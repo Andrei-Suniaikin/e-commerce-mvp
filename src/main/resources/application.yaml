@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: pet_task
+  profiles:
+    active: prod
+  config:
+    import: optional:file:.env[.properties]
+  management:
+    endpoints:
+      web:
+        exposure:
+          include: health,info
