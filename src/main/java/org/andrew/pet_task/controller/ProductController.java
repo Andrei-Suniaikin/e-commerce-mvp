@@ -15,7 +15,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "https://e-commerce-front-eta.vercel.app/")
+@CrossOrigin(origins = "*", allowedHeaders = "*")
 @Slf4j
 public class ProductController {
     private final ProductService productService;
